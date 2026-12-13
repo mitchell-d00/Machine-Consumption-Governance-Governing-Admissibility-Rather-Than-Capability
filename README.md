@@ -756,3 +756,7 @@ Instead, it organizes them into a governance structure centered on admissible pa
 Just as vehicle registration did not replace roads, engines, insurance, or traffic signals, virtual license plates do not replace existing identity technologies.
 
 They provide a common participation identity through which governance becomes observable, accountable, and scalable.
+
+## License
+
+Original project material is available under the [MIT License](LICENSE). Third-party material retains its own notices. See [license scope and retained grants](LICENSE_SCOPE.md).
